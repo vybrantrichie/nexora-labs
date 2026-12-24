@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050b18">
+<title>AI & Software Lab | Nexora Labs</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #050b18;
+  color: #f4f8ff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px 7%;
+  border-bottom: 1px solid #183454;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.logo span { color: #00bfff; }
+
+header a { color: #b9cbe1; text-decoration: none; }
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 55px 6%;
+}
+
+.tag {
+  color: #22d3ee;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(35px, 7vw, 55px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+h1 span, h2 span { color: #00bfff; }
+
+.intro {
+  color: #9aabc2;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+.panel {
+  background: #0b1629;
+  border: 1px solid #1c3b5b;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 25px;
+}
+
+.panel h2 { font-size: 21px; margin-bottom: 10px; }
+
+.panel p { color: #9aabc2; font-size: 14px; }
+
+.editor {
+  width: 100%;
+  min-height: 210px;
+  resize: vertical;
+  background: #030914;
+  color: #7ee7ff;
+  border: 1px solid #234568;
+  border-radius: 9px;
+  padding: 18px;
+  margin-top: 18px;
+  font: 14px/1.7 monospace;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 17px 0;
+}
+
+button {
+  border: 0;
+  border-radius: 7px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.run {
+  background: linear-gradient(100deg, #007dff, #00c9ed);
+  color: white;
+}
+
+.reset {
+  background: #172941;
+  color: white;
+  border: 1px solid #315273;
+}
+
+.preview {
+  background: #fff;
+  color: #172033;
+  width: 100%;
+  height: 190px;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.hint {
+  color: #22d3ee !important;
+  font-size: 12px !important;
+  margin-top: 12px;
+}
+
+.lesson {
+  padding: 18px 0;
+  border-bottom: 1px solid #1c304a;
+}
+
+.lesson:last-child { border: 0; }
+
+.lesson h3 { margin-bottom: 5px; }
+
+.lesson p { color: #9aabc2; font-size: 13px; }
+
+footer {
+  border-top: 1px solid #183454;
+  padding: 25px;
+  text-align: center;
+  color: #8295ad;
+  font-size: 12px;
+}
+
+@media(max-width: 600px) {
+  .container { padding: 40px 5%; }
+  .panel { padding: 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NEXORA <span>LABS</span></div>
+  <a href="index.html">← Back Home</a>
+</header>
+
+<main class="container">
+
+  <span class="tag">EXPLORE · LEARN · DEVELOP</span>
+
+  <h1>AI & Software <span>Lab.</span></h1>
+
+  <p class="intro">
+    Welcome to the Nexora coding laboratory.
+    Learn programming, experiment with code and
+    discover how artificial intelligence can shape
+    the future of technology.
+  </p>
+
+  <section class="panel">
+    <span class="tag">INTERACTIVE LEARNING</span>
+    <h2>JavaScript Playground</h2>
+    <p>
+      Write your first JavaScript program below.
+      Tap Run Code to see the result.
+    </p>
+
+    <textarea id="code" class="editor" spellcheck="false">document.body.innerHTML = `
+  <h2>Hello, Nexora Labs!</h2>
+  <p>My first JavaScript program is working.</p>
+  <p>I'm learning to build the future.</p>
+`;</textarea>
+
+    <div class="actions">
+      <button class="run" id="run">▶ Run Code</button>
+      <button class="reset" id="reset">Reset Example</button>
+    </div>
+
+    <p>YOUR LIVE OUTPUT</p>
+    <iframe
+      id="preview"
+      class="preview"
+      title="JavaScript output"
+      sandbox="allow-scripts">
+    </iframe>
+
+    <p class="hint">
+      Tip: Try changing the text inside the quotation marks.
+    </p>
+  </section>
+
+  <section class="panel">
+    <span class="tag">LEARNING PATH</span>
+    <h2>Start your coding journey.</h2>
+
+    <div class="lesson">
+      <h3>01. HTML Fundamentals</h3>
+      <p>Understand the structure of websites and web pages.</p>
+    </div>
+
+    <div class="lesson">
+      <h3>02. CSS and Web Design</h3>
+      <p>Learn how to create beautiful and responsive interfaces.</p>
+    </div>
+
+    <div class="lesson">
+      <h3>03. JavaScript Programming</h3>
+      <p>Learn variables, functions, logic and interactivity.</p>
+    </div>
+
+    <div class="lesson">
+      <h3>04. Artificial Intelligence</h3>
+      <p>Explore machine learning and intelligent applications.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <span class="tag">OUR PHILOSOPHY</span>
+    <h2>Learn today. <span>Build tomorrow.</span></h2>
+    <p>
+      Technology becomes more powerful when knowledge
+      is shared. Nexora Labs encourages experimentation,
+      collaboration and open-source development.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Nexora Labs · AI & Software Laboratory
+</footer>
+
+<script>
+const editor = document.getElementById("code");
+const preview = document.getElementById("preview");
+
+const example = `document.body.innerHTML = \`
+  <h2>Hello, Nexora Labs!</h2>
+  <p>My first JavaScript program is working.</p>
+  <p>I'm learning to build the future.</p>
+\`;`;
+
+function runCode() {
+  const code = editor.value.replace(/<\/script/gi, "<\\/script");
+  const safeCode = JSON.stringify(code);
+
+  preview.srcdoc = `
+    <!DOCTYPE html>
+    <html>
+    <body style="font-family:Arial;padding:15px;color:#172033">
+    <script>
+      try {
+        new Function(${safeCode})();
+      } catch(error) {
+        document.body.innerHTML =
+          '<h3 style="color:red">Code Error</h3><p></p>';
+        document.querySelector('p').textContent = error.message;
+      }
+    <\/script>
+    </body>
+    </html>
+  `;
+}
+
+document.getElementById("run").addEventListener("click", runCode);
+
+document.getElementById("reset").addEventListener("click", () => {
+  editor.value = example;
+  runCode();
+});
+
+runCode();
+</script>
+
+</body>
+</html>
